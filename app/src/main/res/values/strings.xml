@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Study Scroll</string>
+    <string name="brand_title">STUDY SCROLL</string>
+    <string name="home_tagline">Ton cours devient un fil de révision</string>
+    <string name="import_pdf_button">Importer un PDF</string>
+    <string name="generate_cards_button">Générer mes fiches</string>
+    <string name="btn_know">Je connais</string>
+    <string name="btn_review">À revoir</string>
+    <string name="btn_explanation">Explication</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_scroll">Scroll</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_library">Cours</string>
+    <string name="nav_dashboard">Progrès</string>
+</resources>

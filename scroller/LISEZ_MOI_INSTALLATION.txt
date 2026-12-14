@@ -1,0 +1,12 @@
+STUDY SCROLL — Guide d'installation sur téléphone Android
+=============================================================
+
+1. Fichier installable : StudyScroll.apk (dans ce dossier `scroller/`).
+2. Transférez `StudyScroll.apk` sur votre téléphone Android (USB, Google Drive, WhatsApp, etc.).
+3. Ouvrez le fichier `.apk` depuis le gestionnaire de fichiers de votre téléphone.
+4. Si Android demande l'autorisation, activez « Autoriser l'installation d'applications de cette source » (sources inconnues).
+5. Appuyez sur « Installer », puis ouvrez Study Scroll.
+
+Fonctionnement hors connexion :
+- Sans Internet : consultez vos cours importés, révisez vos fiches en mode Study Scroll, passez les quiz déjà générés et consultez vos résultats.
+- Avec Internet : importez de nouveaux PDF, lancez l'analyse IA Gemini (via Firebase AI Logic sécurisé, sans clé API exposée) et générez de nouvelles fiches ou de nouveaux quiz.

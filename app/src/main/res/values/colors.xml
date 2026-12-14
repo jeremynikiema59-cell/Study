@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="midnight_navy">#FF0A0E1A</color>
+    <color name="midnight_surface">#FF12182B</color>
+    <color name="luminous_violet">#FF9D6BFF</color>
+    <color name="mint_validation">#FF2EE59D</color>
+    <color name="white">#FFF8FAFC</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Study Scroll",
+  "description": "Transforme tes cours PDF en fiches de révision interactives et quiz avec défilement vertical intelligent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
